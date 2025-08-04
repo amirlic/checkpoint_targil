@@ -1,0 +1,19 @@
+{
+  "name": "user-administrator-server",
+  "version": "1.0.0",
+  "description": "User administration server for admin panel",
+  "main": "UserAdministratorServer.js",
+  "type": "module",
+  "scripts": {
+    "start": "node UserAdministratorServer.js",
+    "dev": "nodemon UserAdministratorServer.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "bcrypt": "^5.1.1",
+    "mongoose": "^8.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
